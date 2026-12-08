@@ -119,10 +119,11 @@ Data models expressed in JSON Structure.
 - [Retail Media Api Report Request Structure](https://apis.io/json-structure/albertsons/retail-media-api-report-request-structure/)
 - [Retail Media Api Report Response Structure](https://apis.io/json-structure/albertsons/retail-media-api-report-response-structure/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Albertsons Context](https://apis.io/jsonld/albertsons/albertsons-context/)
 - [Albertsons Retail Media Api Context](https://apis.io/jsonld/albertsons/albertsons-retail-media-api-context/)
 
 #### Vocabulary (1)
@@ -156,11 +157,12 @@ Postman and Open Collection request collections.
 - [Albertsons Media Collective Audiences Reporting API](https://apis.io/collections/albertsons/open-albertsons-reporting-api/)
 - [Albertsons Media Collective API](https://apis.io/collections/albertsons/open-albertsons-retail-media-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Albertsons — jsonschema rules](https://apis.io/rules/albertsons/albertsons-jsonschema-spectral-rules/)
+- [Albertsons API Rules](https://apis.io/rules/albertsons/albertsons-rules/)
 - [Albertsons API Rules](https://apis.io/rules/albertsons/albertsons-spectral-rules/)
 
 #### Security (2)
@@ -199,18 +201,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 28.6 |
+| Contract quality | 32.6 |
 | Contract governance | 27.3 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
-**Agent readiness 30.6** — agent-ready
+**Agent readiness 26.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -220,7 +222,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -233,8 +235,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/albertsons/](https://apis.io/providers/albertsons/).
 
